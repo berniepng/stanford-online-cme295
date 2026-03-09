@@ -1,4 +1,4 @@
-# stanford-online-cme295
+# CME 295 - Transformers & Large Language Models
 Links to lectures, slides and cheatsheet
 
 All lectures are found on YouTube
